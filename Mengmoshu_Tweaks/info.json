@@ -1,0 +1,14 @@
+{
+    "name": "Mengmoshu_Tweaks",
+    "version": "0.0.01",
+    "title": "Mengmoshu Tweaks",
+    "author": "Mengmoshu",
+    "homepage": "",
+    "description": "My personal tweaks and quasi-cheats.",
+    "dependencies":
+    [
+        "base"
+    ],
+    "license": "MIT",
+    "factorio_version": "2.1"
+}
