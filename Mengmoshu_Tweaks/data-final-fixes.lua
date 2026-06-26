@@ -26,3 +26,5 @@ data.raw.item["nuclear-fuel"].stack_size = 2
 -- Landfill, Concrete (and variations), Stone(?), probably not Space Platform tiles
 
 -- TODO: Decide on stack sizes for plates, circuits, plastic, more?
+
+-- TODO: Integrate RSO Radars changes
