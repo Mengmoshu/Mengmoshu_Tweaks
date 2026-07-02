@@ -21,7 +21,6 @@ data.raw.item["express-splitter"].stack_size = 100
 data.raw.item["fast-splitter"].stack_size = 100
 data.raw.item["splitter"].stack_size = 100
 
-
 -- Fuel item stack size increases
 data.raw.item["nuclear-fuel"].stack_size = 2
 
@@ -41,10 +40,15 @@ for i,v in pairs(ammo_list) do
     data.raw.ammo[temp_name].stack_size = data.raw.ammo[temp_name].stack_size * 2
 end
 
--- Pipe stack sizes (double both)
+-- Pipe Stack Sizes
 data.raw.item["pipe"].stack_size = 200
 data.raw.item["pipe-to-ground"].stack_size = 100
 
--- TODO: Decide on stack sizes for plates, circuits, plastic, more?
+-- Material Stack Sizes
+-- TODO: Consider other materials (SA plates, etc.)
+data.raw.item["iron-plate"].stack_size = 200
+data.raw.item["copper-plate"].stack_size = 200
+data.raw.item["steel-plate"].stack_size = 200
+data.raw.item["plastic-bar"].stack_size = 200
 
 -- TODO: Integrate RSO Radars changes
